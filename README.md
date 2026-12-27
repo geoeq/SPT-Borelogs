@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://geoeq.dev/download/"><b>Download</b></a> ·
-  <a href="manual.md">User manual</a> ·
+  <a href="https://geoeq.dev/download/">User manual</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="https://github.com/geoeq/SPT-Borelogs/discussions">Discussions</a> ·

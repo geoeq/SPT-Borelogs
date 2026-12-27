@@ -1,6 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "minimum_version": "1.0.0",
-  "download_url": "https://github.com/geoeq/SPT-Borelogs/releases/latest",
-  "notes": "Free update: rock coring. Record TCR, SCR and RQD per core run and the log continues past refusal."
+  "download_url": "https://geoeq.dev/download/",
+  "notes": "New look with Night mode, import from AGS, DIGGS, Excel and text, and updates inside the program.",
+  "sha256": "0bdcb3e46925b24c561b34e839b4b513d839933840631a5eb2f8573ca2bb8e5c",
+  "size": 74926048
 }

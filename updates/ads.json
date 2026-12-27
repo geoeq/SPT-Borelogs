@@ -24,7 +24,7 @@
       "id": "cap",
       "tag": "Releasing soon",
       "title": "GeoEQ Cap",
-      "text": "Bearing capacity and settlement of shallow foundations, from the soil profile you logged.",
+      "text": "Bearing capacity of strip and circular footings on layered soil, with lower and upper bounds.",
       "cta": "Learn more",
       "url": "https://geoeq.dev/geoeq-bearing-cap/",
       "art": "footing"

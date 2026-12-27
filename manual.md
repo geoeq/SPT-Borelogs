@@ -1,15 +1,15 @@
 # GeoEQ SPT Logs — User Manual
 
-*A [GeoEQ](https://geoeq.org) software · this manual matches version 1.2.*
+*A [GeoEQ](https://geoeq.dev) software · this manual matches version 1.2.*
 
 ---
 
 ## 1. Installation
 
-1. Download the Windows package from the
-   [Releases page](https://github.com/geoeq/SPT-Borelogs/releases/latest).
-2. Run the installer, or unzip the portable package anywhere and run
-   `GeoEQ SPT Logs.exe`.
+1. Download the installer from
+   [geoeq.dev/download](https://geoeq.dev/download/). The first download
+   needs a free account.
+2. Run the installer.
 3. Requirements: Windows 10 / 11, 64-bit.
 
 To try the app immediately, open **File → Open demo project** — a

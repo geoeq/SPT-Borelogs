@@ -3,6 +3,46 @@
 All notable changes to GeoEQ SPT Logs are documented here.
 Dates use YYYY-MM-DD.
 
+## 1.3.0 — RELEASE DATE
+
+A new look, import from the formats you receive, and updates inside the
+program. Files from 1.0, 1.1 and 1.2 open as before.
+
+**New versions are now published on
+[geoeq.dev](https://geoeq.dev/download/).** There is one signed installer
+and no portable ZIP any more.
+
+### Added
+
+- **Updates inside the program.** Press **Update now**: it downloads,
+  checks the file and its signature, installs, and opens your project again.
+- **Import window** for AGS 4, DIGGS XML, JSON, text, CSV and Excel. One
+  file can hold many boreholes. You see each sheet before you import it.
+- **Dashboard and Projects page:** all your project files in one place,
+  with search, status, duplicate and archive.
+- **Light and Night theme.**
+- **Connect AI:** Claude, ChatGPT and other MCP applications can check and
+  prepare logs. Writing is off until you allow it, and each change needs
+  your approval.
+- **Live preview in Company settings.**
+- The Explorer can be hidden with **Ctrl+B**, and the table and the sheet
+  can be resized.
+- A new manual, installed with the program.
+
+### Changed
+
+- The tables work like a spreadsheet: type to replace, Tab and Enter to
+  move, Delete to clear.
+- All sheets of a borehole scroll in one view.
+- A new installation starts with an empty company name.
+
+### Fixed
+
+- Typing in the tables could be invisible or slow.
+- Strata rows that cannot be drawn are now reported with the reason.
+- Values are converted when a file uses other units than your project.
+- Ground levels above 500 are kept.
+
 ## 1.2.0 — 2026-08-26
 
 Rock coring. Refusal is where the driller pulls the split spoon and

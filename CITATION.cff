@@ -8,7 +8,7 @@ authors:
   - family-names: "Qiu"
     given-names: "Tong"
 version: "1.3.0"
-date-released: "2026-08-26"
+date-released: "2026-12-27"
 url: "https://geoeq.dev"
 repository-code: "https://github.com/geoeq/SPT-Borelogs"
 abstract: "Free borehole log software for geotechnical engineers: SPT

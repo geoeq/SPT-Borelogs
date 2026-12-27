@@ -3,7 +3,7 @@
 All notable changes to GeoEQ SPT Logs are documented here.
 Dates use YYYY-MM-DD.
 
-## 1.3.0 — RELEASE DATE
+## 1.3.0 — 2026-12-27
 
 A new look, import from the formats you receive, and updates inside the
 program. Files from 1.0, 1.1 and 1.2 open as before.
